@@ -1,6 +1,7 @@
 ### Hi, I'm Huda Ansari 👋
 
-🚀 Aspiring Data Science & Analytics professional with hands-on experience in Python, SQL, Power BI, and Machine Learning. Skilled in Exploratory Data Analysis (EDA), predictive modelling, and building interactive BI dashboards using DAX and Tableau. Based in Mumbai, I'm currently pursuing my Bachleor of Science in Information technology and actively seeking an entry-level Data Science or Data Analytics role to deliver data-driven business insights and solve real-world problems.
+🚀 Aspiring Data Science & Analytics professional with hands-on experience in Python, SQL, Power BI, Tableau, and Machine Learning. Skilled in Exploratory Data Analysis (EDA), predictive modeling, data visualization, and developing interactive BI dashboards using DAX. Currently pursuing a Bachelor of Science in Information Technology in Mumbai, with a strong interest in applying data-driven approaches to solve real-world business problems. Seeking an entry-level opportunity in Data Science or Data Analytics to contribute analytical skills and deliver meaningful business insights.
+
 
 - 🎯 **Core Focus:** Data Analytics, Exploratory Data Analysis, Predictive Modelling, BI Dashboards
 - 🧠 **Currently Exploring:** Machine learning applications in fintech, aviation, and enterprise analytics
