@@ -1,7 +1,7 @@
 
 
 <h1 align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=27&pause=1000&color=8A63D2&width=750&lines=Hi%2C+I'm+Huda+Ansari+%F0%9F%91%8B;Aspiring+AI%2FML+Engineer;Machine+Learning+Enthusiast;Exploring+Deep+Learning;Building+Intelligent+Systems;Exploring+AI+%26+Robotics"
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=27&pause=1000&color=8A63D2&width=750&lines=Hi%2C+I'm+Huda+Ansari+%F0%9F%91%8B;Aspiring+AI%2FML+Engineer;Machine+Learning+Enthusiast;Exploring+Deep+Learning;Building+Intelligent+Systems"
   alt="Typing SVG" />
 </h1>
 
