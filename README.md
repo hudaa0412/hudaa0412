@@ -1,46 +1,141 @@
-### Hi, I'm Huda Ansari 👋
 
-🚀 Aspiring Data Science & Analytics professional with hands-on experience in Python, SQL, Power BI, Tableau, and Machine Learning. Skilled in Exploratory Data Analysis (EDA), predictive modeling, data visualization, and developing interactive BI dashboards using DAX. Currently pursuing a Bachelor of Science in Information Technology in Mumbai, with a strong interest in applying data-driven approaches to solve real-world business problems. Seeking an entry-level opportunity in Data Science or Data Analytics to contribute analytical skills and deliver meaningful business insights.
+<!-- ================= HEADER ================= -->
 
+<div align="center">
 
-- 🎯 **Core Focus:** Data Analytics, Exploratory Data Analysis, Predictive Modelling, BI Dashboards
-- 🧠 **Currently Exploring:** Machine learning applications in fintech, aviation, and enterprise analytics
-- 🌐 **Approach:** Building practical, real-world datasets and dashboards that mirror actual business problems
-- 🔧 **Goal:** Turning raw data into insights that drive better business decisions
+<img src="assets/huda-github-banner.png" width="100%" alt="Huda Ansari - AI/ML Engineering"/>
 
----
+# Hi, I'm Huda Ansari 👋
 
-### 🛠️ Featured Projects
+### Aspiring AI/ML Engineer | B.Sc. Information Technology Student
 
-Adept at designing enterprise-style datasets and analytics solutions across fintech, banking, aviation, and retail.
+**Driven by Innovation • Focused on Building Intelligent Solutions**
 
-- **[FinCore Banking API](https://github.com/hudaa0412/FinCore_Banking_API)** (SQL, Agile/Sprint methodology)
-  Modernizing a bank's legacy software system using an Agile + Sprint development approach — designing and documenting the database layer for core banking operations.
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hudaa0412)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Machine Learning](https://img.shields.io/badge/Machine_Learning-6A5ACD?style=for-the-badge)](https://scikit-learn.org/)
 
-- **[ShopVerse FinTech Solutions](https://github.com/hudaa0412/ShopVerse_FinTechSolutions)** (Python, SQL, Power BI, DAX)
-  Simulated real-world financial operations for a FinTech company — transactions, customer behavior, lending, and fraud metrics across India — with an interactive Power BI dashboard for reporting and fraud monitoring.
-
-- **[Fundraising Business Intelligence Model](https://github.com/hudaa0412/FundRaising_BusinessIntellegence_Model)** (Python, SQL, Power BI, Tableau, DAX)
-  Designed a BI solution to analyze fundraising campaigns and donor contributions, integrating multi-source data via SQL and building KPI dashboards for campaign visibility.
-
-- **[Dmart Sales Analytics](https://github.com/hudaa0412/Dmart_Sales_Analytics)** (SQL, Power BI, Agile)
-  Sprint-based sales analytics project for a retail dataset, tracking performance metrics and delivering reporting decks styled around the brand.
-
-- **[AeroX NextGen Database](https://github.com/hudaa0412/Aerox_NextGen_DataBase)** (SQL, Power BI)
-  Built an aviation analytics solution for an airline scaling toward 500+ daily flights and 10M+ annual passengers — covering flight operations, passenger booking behavior, revenue performance, aircraft utilization, and crew management.
-
-- **[hudaa0412.github.io](https://github.com/hudaa0412/hudaa0412.github.io)** (HTML)
-  Personal portfolio site.
+</div>
 
 ---
 
-### ⚡ Tech Stack
+<!-- ================= ABOUT ME ================= -->
 
-**Programming & Databases:** Python, SQL, MySQL/MariaDB
-**Data Analysis & Visualization:** Power BI, Tableau, DAX, Excel
-**Machine Learning:** Predictive Modelling, EDA, Random Forest, SMOTE
-**Tools & Platforms:** Git/GitHub, PowerPoint, GitHub Actions
+## 🚀 About Me
+
+I'm **Huda Ansari**, a second-year B.Sc. Information Technology student passionate about Artificial Intelligence, Machine Learning, and building intelligent systems.
+
+- 🎓 Pursuing B.Sc. Information Technology at Mumbai University.
+- 🤖 Interested in AI/ML Engineering and Deep Learning.
+- 🧠 Exploring predictive modelling and intelligent automation.
+- 💻 Developing practical projects using Python and Machine Learning.
+- 🌱 Continuously strengthening my technical and problem-solving skills.
+- 🎯 Aspiring to contribute to real-world AI-driven innovations.
 
 ---
 
-📫 **Let's connect** — open to entry-level Data Science / Analytics opportunities and conversations about data and insights.
+## 🎯 Areas of Interest
+
+- Artificial Intelligence
+- Machine Learning Engineering
+- Deep Learning
+- Robotics
+- Intelligent Automation
+
+---
+
+## ⚡ Technical Stack
+
+### Programming & Query Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+### Data & Visualization
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Microsoft Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+
+### Machine Learning & MLOps
+
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
+![FLAML](https://img.shields.io/badge/FLAML-6A5ACD?style=flat-square)
+
+### Development & Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+---
+
+## 💻 Featured Projects
+
+### 1. Predictive Maintenance – Coal Mine
+
+Machine Learning project focused on predicting equipment failures using operational and sensor data.
+
+**Focus:** Data preprocessing, feature engineering, model training and evaluation.
+
+### 2. Telecom Customer Churn Prediction
+
+An end-to-end Machine Learning project to identify customers who are likely to discontinue a service.
+
+**Focus:** Classification, preprocessing pipelines, model comparison and evaluation.
+
+### 3. Fundraising Analytics Dashboard
+
+A business-oriented analytics project designed to explore fundraising performance and provide actionable insights.
+
+**Focus:** Power BI, SQL, business intelligence and data visualization.
+
+<!-- Replace the repository placeholders with your actual repository names -->
+
+<!--
+[Coal Mine Project](https://github.com/hudaa0412/REPOSITORY_NAME)
+[Telecom Churn Project](https://github.com/hudaa0412/REPOSITORY_NAME)
+[Fundraising Project](https://github.com/hudaa0412/REPOSITORY_NAME)
+-->
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=hudaa0412&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hudaa0412&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="65%" src="https://streak-stats.demolab.com?user=hudaa0412&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hudaa0412)
+
+<!-- Add your LinkedIn and email links here -->
+
+</div>
+
+---
+
+<div align="center">
+
+### ✨ Keep Learning. Keep Building. Keep Innovating.
+
+*"The future belongs to those who build it."*
+
+</div>
