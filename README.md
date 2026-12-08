@@ -147,14 +147,6 @@ A business-oriented analytics project designed to explore fundraising performanc
 
 ---
 
-## 🤝 Connect With Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hudaa0412)
-
-<!-- Add your LinkedIn and email links here -->
-
 </div>
 
 ---
