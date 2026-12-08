@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="assets/huda-github-banner.png" width="100%" alt="Huda Ansari - AI/ML Engineering"/>
+<img src="C:\Users\Huda Ansari\OneDrive\Pictures\Screenshots\Screenshot 2026-12-08 125928.png" width="100%" alt="Huda Ansari - AI/ML Engineering"/>
 
 # Hi, I'm Huda Ansari 👋
 
