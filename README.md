@@ -1,21 +1,17 @@
 
-<!-- ================= HEADER ================= -->
 
-<div align="center">
+<h1 align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=27&pause=1000&color=8A63D2&width=750&lines=Hi%2C+I'm+Huda+Ansari+%F0%9F%91%8B;Aspiring+AI%2FML+Engineer;Machine+Learning+Enthusiast;Exploring+Deep+Learning;Building+Intelligent+Systems;Exploring+AI+%26+Robotics"
+  alt="Typing SVG" />
+</h1>
 
-<img src="C:\Users\Huda Ansari\OneDrive\Pictures\Screenshots\Screenshot 2026-12-08 125928.png" width="100%" alt="Huda Ansari - AI/ML Engineering"/>
+### Driven by Innovation | Building Intelligent Solutions
 
-# Hi, I'm Huda Ansari 👋
-
-### Aspiring AI/ML Engineer | B.Sc. Information Technology Student
-
-**Driven by Innovation • Focused on Building Intelligent Solutions**
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hudaa0412)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Machine Learning](https://img.shields.io/badge/Machine_Learning-6A5ACD?style=for-the-badge)](https://scikit-learn.org/)
-
-</div>
+<p>
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-8A63D2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Machine_Learning-3776AB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Deep_Learning-00897B?style=for-the-badge" />
+</p>
 
 ---
 
